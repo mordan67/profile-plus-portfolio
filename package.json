@@ -1,0 +1,32 @@
+{
+  "name": "profile-plus",
+  "private": true,
+  "scripts": {
+    "dev": "next dev --webpack",
+    "build": "next build --webpack",
+    "start": "next start",
+    "smoke": "node scripts/smoke.mjs"
+  },
+  "dependencies": {
+    "next": "16.5.3",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "typescript": "5.9.3",
+    "@types/node": "26.6.12",
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "tailwindcss": "4.3.5",
+    "@tailwindcss/postcss": "4.3.5",
+    "framer-motion": "15.0.3",
+    "lucide-react": "1.96.0",
+    "idb-keyval": "6.3.0",
+    "papaparse": "5.7.2",
+    "@types/papaparse": "5.5.3",
+    "class-variance-authority": "0.7.1",
+    "@fontsource-variable/manrope": "6.0.0"
+  },
+  "devDependencies": {
+    "playwright": "1.66.1",
+    "prettier": "3.10.3"
+  }
+}
